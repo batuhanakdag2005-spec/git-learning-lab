@@ -8,3 +8,4 @@ Today I will practice:
 - Commit
 - Push
 - Pull
+I successfully completed my first Git push!
