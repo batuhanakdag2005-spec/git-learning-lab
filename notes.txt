@@ -9,3 +9,4 @@ Today I will practice:
 - Push
 - Pull
 I successfully completed my first Git push!
+I learned how to use Git Pull!
