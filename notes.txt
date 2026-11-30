@@ -1,0 +1,10 @@
+GIT LEARNING LAB
+
+My name is Batuhan.
+I am learning Git and GitHub.
+
+Today I will practice:
+- Add
+- Commit
+- Push
+- Pull
